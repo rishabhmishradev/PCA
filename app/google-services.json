@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "248356951060",
+    "project_id": "pcap-569ef",
+    "storage_bucket": "pcap-569ef.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:248356951060:android:e635bbcd4a357fb5d34301",
+        "android_client_info": {
+          "package_name": "com.example.pca"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA703ySGAk9OGh4CBf3_u-ps1oAP60l284"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
